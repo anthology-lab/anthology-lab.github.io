@@ -34,7 +34,7 @@
         let here = 0;
         items.forEach(it => {
           const group = it.closest('.agroup');
-          const hay = (it.textContent + ' ' + (group ? group.querySelector('.aname').textContent : '')).toLowerCase();
+          const hay = (it.textContent + ' ' + (it.dataset.alt || '') + ' ' + (group ? group.querySelector('.aname').textContent : '')).toLowerCase();
           const ok = (!w || hay.includes(w)) && (!book || (it.dataset.book || '').includes('|' + book + '|')) && sels.every(s => !s.value || (s.dataset.key === 'tag' ? it.dataset.tag.includes('|' + s.value + '|') : it.dataset[s.dataset.key] === s.value));
           it.hidden = !ok; if (ok) { shown++; here++; }
         });
