@@ -37,7 +37,7 @@ img { max-width: 100%; }
 .top nav a.on::before { content: "↳"; color: var(--sec, var(--acc)); }
 .top nav a:hover { color: var(--acc); }
 .top nav sup { font: 10px var(--mono); color: var(--mute); }
-.ubar { display: flex; justify-content: space-between; gap: 6px 18px; flex-wrap: wrap; padding: 8px var(--pad); border-bottom: 1px solid var(--rule); background: var(--card); font: 10.5px var(--mono); text-transform: uppercase; letter-spacing: .03em; }
+.ubar { display: flex; justify-content: space-between; gap: 6px 18px; flex-wrap: wrap; padding: 8px var(--pad); border-bottom: 1px solid var(--rule); background: var(--card); font: 10.5px var(--mono); }
 .ubar a { text-decoration: none; }
 .ubar a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .ubar .who { font-weight: 400; color: var(--ink); }
