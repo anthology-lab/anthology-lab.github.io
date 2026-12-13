@@ -2,7 +2,7 @@
 :root {
   --sans: 'Inter Tight', system-ui, sans-serif;
   --mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
-  --paper: #f7f7f5; --card: #ffffff; --ink: #141414; --mute: #74726d; --rule: #141414; --soft: #dddcd7;
+  --paper: #faf9f6; --card: #faf9f6; --ink: #141414; --mute: #74726d; --rule: #141414; --soft: #dddcd7;
   --acc: var(--ink);
   --c-books: var(--ink); --c-films: var(--ink); --c-podcasts: var(--ink); --c-commonplace: var(--ink); --mark-k: 20%;
   --pad: 14px;
@@ -34,7 +34,7 @@ img { max-width: 100%; }
 .top .brand { font-weight: 600; letter-spacing: -.01em; text-decoration: none; border-right: 1px solid var(--rule); min-width: 180px; }
 .top nav { flex: 1; justify-content: space-around; gap: 14px; font-size: 17px; letter-spacing: -.01em; }
 .top nav a { text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
-.top nav a.on::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--sec, var(--acc)); }
+.top nav a.on::before { content: "↳"; color: var(--sec, var(--acc)); }
 .top nav a:hover { color: var(--acc); }
 .top nav sup { font: 10px var(--mono); color: var(--mute); }
 .ubar { display: flex; justify-content: space-between; gap: 6px 18px; flex-wrap: wrap; padding: 8px var(--pad); border-bottom: 1px solid var(--rule); background: var(--card); font: 10.5px var(--mono); text-transform: uppercase; letter-spacing: .03em; }
@@ -139,7 +139,7 @@ img { max-width: 100%; }
 .item-main { min-width: 0; }
 .item-main > * { padding-left: 28px; padding-right: 28px; }
 .item-main .ref { color: var(--mute); margin: 0; padding-top: 18px; }
-.item-main .ref::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--sec); margin-right: 7px; }
+.item-main .ref::before { content: "↳"; color: var(--sec); margin-right: 6px; }
 .item .title { font-size: clamp(36px, 5vw, 72px); line-height: .95; letter-spacing: -.045em; font-weight: 600; margin: 0; padding-top: 10px; padding-bottom: 22px; border-bottom: 1px solid var(--rule); }
 .prose { font-size: 17px; line-height: 1.55; counter-reset: sec; overflow-wrap: break-word; padding-top: 22px; padding-bottom: 6px; }
 .prose > * { max-width: 68ch; }
