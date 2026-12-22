@@ -287,3 +287,9 @@ a.sec-h:hover h2 { color: var(--acc); }
 .privhead p, .privend { font-size: 17px; line-height: 1.55; max-width: 68ch; margin: 0; }
 .privend { padding: 18px var(--pad) 22px; }
 .privend .mono { display: block; margin-top: 10px; font-size: 11px; color: var(--mute); }
+
+/* creative commons icons in the footer */
+.footer .cc img { height: 1.25em; width: auto; vertical-align: -.3em; margin-right: 2px; }
+.footer .cc img:last-of-type { margin-right: 5px; }
+:root[data-theme="dark"] .footer .cc img { filter: invert(1); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .footer .cc img { filter: invert(1); } }
