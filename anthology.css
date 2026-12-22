@@ -282,6 +282,10 @@ a.sec-h:hover h2 { color: var(--acc); }
   .priv { grid-template-columns: 1fr; }
   .priv > section + section { border-left: 0; border-top: 1px solid var(--rule); }
 }
+.priv.four { grid-template-columns: repeat(2, 1fr); }
+.priv.four > section:nth-child(3) { border-left: 0; }
+.priv.four > section:nth-child(n+3) { border-top: 1px solid var(--rule); }
+@media (max-width: 760px) { .priv.four { grid-template-columns: 1fr; } }
 .privhead { padding: 22px var(--pad) 22px; }
 .privhead h1 { margin: 4px 0 14px; font-size: clamp(36px, 5vw, 72px); line-height: .95; letter-spacing: -.045em; font-weight: 600; }
 .privhead p, .privend { font-size: 17px; line-height: 1.55; max-width: 68ch; margin: 0; }
