@@ -173,6 +173,7 @@ img { max-width: 100%; }
 .next a:hover { background: var(--ink); color: var(--paper); }
 .from-book { margin: 0; padding-top: 12px; padding-bottom: 12px; border-top: 1px solid var(--rule); }
 .footer { display: flex; justify-content: space-between; gap: 12px; padding: 12px var(--pad); color: var(--mute); border-top: 1px solid var(--rule); margin-top: -1px; }
+.footer a { color: var(--mute); }
 
 /* home */
 .hero { display: grid; grid-template-columns: 8fr 4fr; border-bottom: 1px solid var(--rule); }
@@ -267,3 +268,22 @@ a.sec-h:hover h2 { color: var(--acc); }
 .cov:hover .bt, .mrow:hover .lt, .qline:hover .qt, .idx a:hover .t, .qbox a:hover p, a.sec-h:hover h2, .top nav a:hover, .path .chip:hover, .results .hit:hover {
   text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px;
 }
+
+/* ---------- privacy page: three boxed cells side by side ---------- */
+.priv { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.priv > section { padding: 20px var(--pad) 24px; min-width: 0; }
+.priv > section + section { border-left: 1px solid var(--rule); }
+.priv h2 { font-size: 22px; line-height: 1.15; font-weight: 600; letter-spacing: -.02em; margin: 0 0 12px; color: var(--acc-text, var(--ink)); }
+.priv p, .priv ul { font-size: 16px; line-height: 1.55; margin: 0 0 .8em; }
+.priv ul { padding-left: 1.1em; }
+.priv li + li { margin-top: 8px; }
+.priv a { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 900px) {
+  .priv { grid-template-columns: 1fr; }
+  .priv > section + section { border-left: 0; border-top: 1px solid var(--rule); }
+}
+.privhead { padding: 22px var(--pad) 22px; }
+.privhead h1 { margin: 4px 0 14px; font-size: clamp(36px, 5vw, 72px); line-height: .95; letter-spacing: -.045em; font-weight: 600; }
+.privhead p, .privend { font-size: 17px; line-height: 1.55; max-width: 68ch; margin: 0; }
+.privend { padding: 18px var(--pad) 22px; }
+.privend .mono { display: block; margin-top: 10px; font-size: 11px; color: var(--mute); }
